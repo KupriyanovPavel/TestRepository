@@ -1,0 +1,1205 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.1.21)  4 AUG 2026 17:00
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**./modulatorFree.tex
+(modulatorFree.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/revt
+ex\revtex4-2.cls
+Document Class: revtex4-2 2022/06/05 4.2f (https://journals.aps.org/revtex/ for
+ documentation)
+ Copyright (c) 2019 American Physical Society.
+ mailto:revtex@aps.org
+ Licensed under the LPPL:
+http://www.ctan.org/tex-archive/macros/latex/base/lppl.txt
+ Arthur Ogawa <arthur_ogawa at sbcglobal dot net>
+ Based on work by David Carlisle <david at dcarlisle.demon.co.uk>
+ Version (4.2d--4.2f): Modified by Mark Doyle and Phelype Oleinik
+ .
+ltxutil[2022/06/05 4.2f utilities package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+LaTeX Info: Redefining \@centercr on input line 356.
+Class revtex4-2 Info: Repairing hyperref-unfriendly LaTeX definition of \mpfoot
+note on input line 492.
+Class revtex4-2 Info: Repairing broken LateX \@sect on input line 814.
+\intertabularlinepenalty=\count275
+\@tbpen=\count276
+\@arstrutbox@hline=\box53
+Class revtex4-2 Info: Repairing broken LaTeX \@xbitor on input line 1845.
+Class revtex4-2 Info: Making \typeout \long on input line 2110.
+ltxfront[2022/06/05 4.2f frontmatter package (AO,DPC,MD)]
+\c@affil=\count277
+\c@collab=\count278
+\absbox=\box54
+ltxgrid[2022/06/05 4.2f page grid package (portions licensed from W. E. Baxter 
+web at superscript.com)]
+\c@linecount=\count279
+\output@latex=\toks17
+\box@size@1=\box55
+\box@size@2=\box56
+\@protection@box=\box57
+\@topmark@saved=\toks18
+\footins@saved=\box58
+\footins@recovered=\box59
+\column@recovered=\box60
+\pagesofar=\box61
+\footsofar=\box62
+\pagegrid@col=\count280
+Class revtex4-2 Info: Overriding \@vspace, \@vspacer, \@no@pgbk, \@newline, and
+ \\  on input line 5676.
+\c@part=\count281
+\c@section=\count282
+\c@subsection=\count283
+\c@subsubsection=\count284
+\c@paragraph=\count285
+\c@subparagraph=\count286
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\c@figure=\count287
+\fbox@1=\box63
+\c@table=\count288
+\fbox@2=\box64
+\c@video=\count289
+\fbox@4=\box65
+\@bibdataout=\write3
+\widetext@top=\box66
+\widetext@bot=\box67
+
+Class revtex4-2 Warning: No Society specified, using default society aps.
+
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/revt
+ex\aps4-2.rtx
+File: aps4-2 2022/06/05 4.2f (https://journals.aps.org/revtex/ for documentatio
+n)
+Class revtex4-2 Info: RevTeX society APS selected on input line 40.
+)
+Class revtex4-2 Info: Selecting journal prab on input line 7671.
+Class revtex4-2 Info: APS journal PRAB selected on input line 7672.
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/revt
+ex\aps10pt4-2.rtx
+File: aps10pt4-2 2022/06/05 4.2f (https://journals.aps.org/revtex/ for document
+ation)
+Class revtex4-2 Info: RevTeX pointsize 10pt selected on input line 39.
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/text
+case\textcase.sty
+Package: textcase 2025/02/16 v1.05 Text only upper/lower case changing (DPC)
+Package textcase Info: Defining Legacy names on input line 20.
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/amsf
+onts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/amsf
+onts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\@emptytoks=\toks19
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/amsm
+ath\amsmath.sty
+Package: amsmath 2025/07/09 v2.17z AMS math features
+\@mathmargin=\skip51
+
+For additional information on amsmath, use the `?' option.
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/amsm
+ath\amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/amsm
+ath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks20
+\ex@=\dimen148
+)
+LaTeX Info: Redefining \text on input line 28.
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/amsm
+ath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen149
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/amsm
+ath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count290
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count291
+\leftroot@=\count292
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count293
+\DOTSCASE@=\count294
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box68
+\strutbox@=\box69
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen150
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count295
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count296
+\dotsspace@=\muskip17
+\c@parentequation=\count297
+\dspbrk@lvl=\count298
+\tag@help=\toks21
+\row@=\count299
+\column@=\count300
+\maxfields@=\count301
+\andhelp@=\toks22
+\eqnshift@=\dimen151
+\alignsep@=\dimen152
+\tagshift@=\dimen153
+\tagwidth@=\dimen154
+\totwidth@=\dimen155
+\lineht@=\dimen156
+\@envbody=\toks23
+\multlinegap=\skip52
+\multlinetaggap=\skip53
+\mathdisplay@stack=\toks24
+LaTeX Info: Redefining \[ on input line 2950.
+LaTeX Info: Redefining \] on input line 2951.
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/url\
+url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/natb
+ib\natbib.sty
+Package: natbib 2010/09/13 8.31b (PWD, AO)
+\bibhang=\skip54
+\bibsep=\skip55
+LaTeX Info: Redefining \cite on input line 694.
+\c@NAT@ctr=\count302
+)
+Class revtex4-2 Info: Repairing natbib's \BibitemShut on input line 7676.
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/revt
+ex\revsymb4-2.sty
+Package: revsymb4-2 2022/06/05 4.2f (https://journals.aps.org/revtex/ for docum
+entation)
+LaTeX Info: Redefining \frak on input line 104.
+LaTeX Info: Redefining \Bbb on input line 120.
+LaTeX Info: Redefining \REV@mathfrak on input line 128.
+))
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/base
+\inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks25
+\inpenc@posthook=\toks26
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/base
+\fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/cyri
+llic\t2aenc.def
+File: t2aenc.def 2023/11/07 v1.0k Cyrillic encoding definition file
+Now handling font encoding T2A ...
+... processing UTF-8 mapping file for font encoding T2A
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/base
+\t2aenc.dfu
+File: t2aenc.dfu 2022/06/07 v1.3c UTF-8 support
+   defining Unicode char U+00A4 (decimal 164)
+   defining Unicode char U+00A7 (decimal 167)
+   defining Unicode char U+00AB (decimal 171)
+   defining Unicode char U+00BB (decimal 187)
+   defining Unicode char U+0131 (decimal 305)
+   defining Unicode char U+0237 (decimal 567)
+   defining Unicode char U+0400 (decimal 1024)
+   defining Unicode char U+0401 (decimal 1025)
+   defining Unicode char U+0402 (decimal 1026)
+   defining Unicode char U+0403 (decimal 1027)
+   defining Unicode char U+0404 (decimal 1028)
+   defining Unicode char U+0405 (decimal 1029)
+   defining Unicode char U+0406 (decimal 1030)
+   defining Unicode char U+0407 (decimal 1031)
+   defining Unicode char U+0408 (decimal 1032)
+   defining Unicode char U+0409 (decimal 1033)
+   defining Unicode char U+040A (decimal 1034)
+   defining Unicode char U+040B (decimal 1035)
+   defining Unicode char U+040C (decimal 1036)
+   defining Unicode char U+040D (decimal 1037)
+   defining Unicode char U+040E (decimal 1038)
+   defining Unicode char U+040F (decimal 1039)
+   defining Unicode char U+0410 (decimal 1040)
+   defining Unicode char U+0411 (decimal 1041)
+   defining Unicode char U+0412 (decimal 1042)
+   defining Unicode char U+0413 (decimal 1043)
+   defining Unicode char U+0414 (decimal 1044)
+   defining Unicode char U+0415 (decimal 1045)
+   defining Unicode char U+0416 (decimal 1046)
+   defining Unicode char U+0417 (decimal 1047)
+   defining Unicode char U+0418 (decimal 1048)
+   defining Unicode char U+0419 (decimal 1049)
+   defining Unicode char U+041A (decimal 1050)
+   defining Unicode char U+041B (decimal 1051)
+   defining Unicode char U+041C (decimal 1052)
+   defining Unicode char U+041D (decimal 1053)
+   defining Unicode char U+041E (decimal 1054)
+   defining Unicode char U+041F (decimal 1055)
+   defining Unicode char U+0420 (decimal 1056)
+   defining Unicode char U+0421 (decimal 1057)
+   defining Unicode char U+0422 (decimal 1058)
+   defining Unicode char U+0423 (decimal 1059)
+   defining Unicode char U+0424 (decimal 1060)
+   defining Unicode char U+0425 (decimal 1061)
+   defining Unicode char U+0426 (decimal 1062)
+   defining Unicode char U+0427 (decimal 1063)
+   defining Unicode char U+0428 (decimal 1064)
+   defining Unicode char U+0429 (decimal 1065)
+   defining Unicode char U+042A (decimal 1066)
+   defining Unicode char U+042B (decimal 1067)
+   defining Unicode char U+042C (decimal 1068)
+   defining Unicode char U+042D (decimal 1069)
+   defining Unicode char U+042E (decimal 1070)
+   defining Unicode char U+042F (decimal 1071)
+   defining Unicode char U+0430 (decimal 1072)
+   defining Unicode char U+0431 (decimal 1073)
+   defining Unicode char U+0432 (decimal 1074)
+   defining Unicode char U+0433 (decimal 1075)
+   defining Unicode char U+0434 (decimal 1076)
+   defining Unicode char U+0435 (decimal 1077)
+   defining Unicode char U+0436 (decimal 1078)
+   defining Unicode char U+0437 (decimal 1079)
+   defining Unicode char U+0438 (decimal 1080)
+   defining Unicode char U+0439 (decimal 1081)
+   defining Unicode char U+043A (decimal 1082)
+   defining Unicode char U+043B (decimal 1083)
+   defining Unicode char U+043C (decimal 1084)
+   defining Unicode char U+043D (decimal 1085)
+   defining Unicode char U+043E (decimal 1086)
+   defining Unicode char U+043F (decimal 1087)
+   defining Unicode char U+0440 (decimal 1088)
+   defining Unicode char U+0441 (decimal 1089)
+   defining Unicode char U+0442 (decimal 1090)
+   defining Unicode char U+0443 (decimal 1091)
+   defining Unicode char U+0444 (decimal 1092)
+   defining Unicode char U+0445 (decimal 1093)
+   defining Unicode char U+0446 (decimal 1094)
+   defining Unicode char U+0447 (decimal 1095)
+   defining Unicode char U+0448 (decimal 1096)
+   defining Unicode char U+0449 (decimal 1097)
+   defining Unicode char U+044A (decimal 1098)
+   defining Unicode char U+044B (decimal 1099)
+   defining Unicode char U+044C (decimal 1100)
+   defining Unicode char U+044D (decimal 1101)
+   defining Unicode char U+044E (decimal 1102)
+   defining Unicode char U+044F (decimal 1103)
+   defining Unicode char U+0450 (decimal 1104)
+   defining Unicode char U+0451 (decimal 1105)
+   defining Unicode char U+0452 (decimal 1106)
+   defining Unicode char U+0453 (decimal 1107)
+   defining Unicode char U+0454 (decimal 1108)
+   defining Unicode char U+0455 (decimal 1109)
+   defining Unicode char U+0456 (decimal 1110)
+   defining Unicode char U+0457 (decimal 1111)
+   defining Unicode char U+0458 (decimal 1112)
+   defining Unicode char U+0459 (decimal 1113)
+   defining Unicode char U+045A (decimal 1114)
+   defining Unicode char U+045B (decimal 1115)
+   defining Unicode char U+045C (decimal 1116)
+   defining Unicode char U+045D (decimal 1117)
+   defining Unicode char U+045E (decimal 1118)
+   defining Unicode char U+045F (decimal 1119)
+   defining Unicode char U+0490 (decimal 1168)
+   defining Unicode char U+0491 (decimal 1169)
+   defining Unicode char U+0492 (decimal 1170)
+   defining Unicode char U+0493 (decimal 1171)
+   defining Unicode char U+0496 (decimal 1174)
+   defining Unicode char U+0497 (decimal 1175)
+   defining Unicode char U+0498 (decimal 1176)
+   defining Unicode char U+0499 (decimal 1177)
+   defining Unicode char U+049A (decimal 1178)
+   defining Unicode char U+049B (decimal 1179)
+   defining Unicode char U+049C (decimal 1180)
+   defining Unicode char U+049D (decimal 1181)
+   defining Unicode char U+04A0 (decimal 1184)
+   defining Unicode char U+04A1 (decimal 1185)
+   defining Unicode char U+04A2 (decimal 1186)
+   defining Unicode char U+04A3 (decimal 1187)
+   defining Unicode char U+04A4 (decimal 1188)
+   defining Unicode char U+04A5 (decimal 1189)
+   defining Unicode char U+04AA (decimal 1194)
+   defining Unicode char U+04AB (decimal 1195)
+   defining Unicode char U+04AE (decimal 1198)
+   defining Unicode char U+04AF (decimal 1199)
+   defining Unicode char U+04B0 (decimal 1200)
+   defining Unicode char U+04B1 (decimal 1201)
+   defining Unicode char U+04B2 (decimal 1202)
+   defining Unicode char U+04B3 (decimal 1203)
+   defining Unicode char U+04B6 (decimal 1206)
+   defining Unicode char U+04B7 (decimal 1207)
+   defining Unicode char U+04B8 (decimal 1208)
+   defining Unicode char U+04B9 (decimal 1209)
+   defining Unicode char U+04BA (decimal 1210)
+   defining Unicode char U+04BB (decimal 1211)
+   defining Unicode char U+04C0 (decimal 1216)
+   defining Unicode char U+04C1 (decimal 1217)
+   defining Unicode char U+04C2 (decimal 1218)
+   defining Unicode char U+04D0 (decimal 1232)
+   defining Unicode char U+04D1 (decimal 1233)
+   defining Unicode char U+04D2 (decimal 1234)
+   defining Unicode char U+04D3 (decimal 1235)
+   defining Unicode char U+04D4 (decimal 1236)
+   defining Unicode char U+04D5 (decimal 1237)
+   defining Unicode char U+04D6 (decimal 1238)
+   defining Unicode char U+04D7 (decimal 1239)
+   defining Unicode char U+04D8 (decimal 1240)
+   defining Unicode char U+04D9 (decimal 1241)
+   defining Unicode char U+04DA (decimal 1242)
+   defining Unicode char U+04DB (decimal 1243)
+   defining Unicode char U+04DC (decimal 1244)
+   defining Unicode char U+04DD (decimal 1245)
+   defining Unicode char U+04DE (decimal 1246)
+   defining Unicode char U+04DF (decimal 1247)
+   defining Unicode char U+04E2 (decimal 1250)
+   defining Unicode char U+04E3 (decimal 1251)
+   defining Unicode char U+04E4 (decimal 1252)
+   defining Unicode char U+04E5 (decimal 1253)
+   defining Unicode char U+04E6 (decimal 1254)
+   defining Unicode char U+04E7 (decimal 1255)
+   defining Unicode char U+04E8 (decimal 1256)
+   defining Unicode char U+04E9 (decimal 1257)
+   defining Unicode char U+04EC (decimal 1260)
+   defining Unicode char U+04ED (decimal 1261)
+   defining Unicode char U+04EE (decimal 1262)
+   defining Unicode char U+04EF (decimal 1263)
+   defining Unicode char U+04F0 (decimal 1264)
+   defining Unicode char U+04F1 (decimal 1265)
+   defining Unicode char U+04F2 (decimal 1266)
+   defining Unicode char U+04F3 (decimal 1267)
+   defining Unicode char U+04F4 (decimal 1268)
+   defining Unicode char U+04F5 (decimal 1269)
+   defining Unicode char U+04F8 (decimal 1272)
+   defining Unicode char U+04F9 (decimal 1273)
+   defining Unicode char U+200C (decimal 8204)
+   defining Unicode char U+2013 (decimal 8211)
+   defining Unicode char U+2014 (decimal 8212)
+   defining Unicode char U+2018 (decimal 8216)
+   defining Unicode char U+2019 (decimal 8217)
+   defining Unicode char U+201C (decimal 8220)
+   defining Unicode char U+201D (decimal 8221)
+   defining Unicode char U+201E (decimal 8222)
+   defining Unicode char U+2030 (decimal 8240)
+   defining Unicode char U+2031 (decimal 8241)
+   defining Unicode char U+2116 (decimal 8470)
+   defining Unicode char U+2329 (decimal 9001)
+   defining Unicode char U+3008 (decimal 12296)
+   defining Unicode char U+232A (decimal 9002)
+   defining Unicode char U+3009 (decimal 12297)
+   defining Unicode char U+2423 (decimal 9251)
+   defining Unicode char U+27E8 (decimal 10216)
+   defining Unicode char U+27E9 (decimal 10217)
+   defining Unicode char U+FB00 (decimal 64256)
+   defining Unicode char U+FB01 (decimal 64257)
+   defining Unicode char U+FB02 (decimal 64258)
+   defining Unicode char U+FB03 (decimal 64259)
+   defining Unicode char U+FB04 (decimal 64260)
+   defining Unicode char U+FB05 (decimal 64261)
+   defining Unicode char U+FB06 (decimal 64262)
+))
+LaTeX Font Info:    Trying to load font information for T2A+cmr on input line 1
+16.
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/cyri
+llic\t2acmr.fd
+File: t2acmr.fd 2001/08/11 v1.0a Computer Modern Cyrillic font definitions
+))
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/generic/ba
+bel\babel.sty
+Package: babel 2025/12/11 v25.17 The multilingual framework for LuaLaTeX, pdfLa
+TeX and XeLaTeX
+\babel@savecnt=\count303
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input li
+ne 2068.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input li
+ne 2070.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input lin
+e 2072.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input lin
+e 2073.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) 
+on input line 2074.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) 
+on input line 2076.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) 
+on input line 2101.
+\U@D=\dimen157
+\l@unhyphenated=\language79
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/generic/ba
+bel\txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count304
+Package babel Info: Configuration files are deprecated, as
+(babel)             they can break document portability.
+(babel)             Reported on input line 4196.
+
+*************************************
+* Local config file bblopts.cfg used
+*
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/arab
+i\bblopts.cfg
+File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of
+ babel
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/generic/ba
+bel/locale/ru\babel-russian.tex)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/generic/ba
+bel/locale/en\babel-english.tex)
+Package babel Info: Importing font and identification data for russian
+(babel)             from babel-ru.ini. Reported on input line 4320.
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/babe
+l-russian\russianb.ldf
+File: russianb.ldf 2021/01/10 1.3m Russian support for the Babel system
+Language: russian 2020/09/09 1.3k Russian support for the Babel system
+Package babel Info: Making " an active character on input line 124.
+Package babel Info: Default for \cyrdash is provided on input line 163.
+)
+Package babel Info: Importing font and identification data for english
+(babel)             from babel-en.ini. Reported on input line 4320.
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/babe
+l-english\english.ldf
+Language: english 2017/06/06 v3.3r English support from the babel system
+Package babel Info: Hyphen rules for 'canadian' set to \l@english
+(babel)             (\language0). Reported on input line 102.
+Package babel Info: Hyphen rules for 'australian' set to \l@ukenglish
+(babel)             (\language73). Reported on input line 105.
+Package babel Info: Hyphen rules for 'newzealand' set to \l@ukenglish
+(babel)             (\language73). Reported on input line 108.
+))
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/grap
+hics\color.sty
+Package: color 2025/01/14 v1.3e Standard LaTeX Color (DPC)
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/grap
+hics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package color Info: Driver file: pdftex.def on input line 149.
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/grap
+hics-def\pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/grap
+hics\mathcolor.ltx))
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/generic/so
+ul\soul.sty
+Package: soul 2023-06-14 v3.1 Permit use of UTF-8 characters in soul (HO)
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/generic/so
+ul\soul-ori.sty
+Package: soul-ori 2023-06-14 v3.1 letterspacing/underlining (mf)
+\SOUL@word=\toks27
+\SOUL@lasttoken=\toks28
+\SOUL@syllable=\toks29
+\SOUL@cmds=\toks30
+\SOUL@buffer=\toks31
+\SOUL@token=\toks32
+\SOUL@syllgoal=\dimen158
+\SOUL@syllwidth=\dimen159
+\SOUL@charkern=\dimen160
+\SOUL@hyphkern=\dimen161
+\SOUL@dimen=\dimen162
+\SOUL@dimeni=\dimen163
+\SOUL@minus=\count305
+\SOUL@comma=\count306
+\SOUL@apo=\count307
+\SOUL@grave=\count308
+\SOUL@spaceskip=\skip56
+\SOUL@ttwidth=\dimen164
+\SOUL@uldp=\dimen165
+\SOUL@ulht=\dimen166
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/generic/in
+fwarerr\infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/generic/et
+excmds\etexcmds.sty
+Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/generic/if
+tex\iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+)))
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/csqu
+otes\csquotes.sty
+Package: csquotes 2026-05-19 v5.2p context-sensitive quotations (JAW)
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/etoo
+lbox\etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count309
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/grap
+hics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks33
+)
+\csq@reset=\count310
+\csq@gtype=\count311
+\csq@glevel=\count312
+\csq@qlevel=\count313
+\csq@maxlvl=\count314
+\csq@tshold=\count315
+\csq@ltx@everypar=\toks34
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/csqu
+otes\csquotes.def
+File: csquotes.def 2026-05-19 v5.2p csquotes generic definitions (JAW)
+)
+Package csquotes Info: Trying to load configuration file 'csquotes.cfg'...
+Package csquotes Info: ... configuration file loaded successfully.
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/csqu
+otes\csquotes.cfg
+File: csquotes.cfg 
+)
+Package csquotes Info: Enabling multilingual quotes.
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/grap
+hics\graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/grap
+hics\graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/grap
+hics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/grap
+hics-cfg\graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+)
+\Gin@req@height=\dimen167
+\Gin@req@width=\dimen168
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/capt
+ion\subcaption.sty
+Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/capt
+ion\caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/capt
+ion\caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen169
+\captionmargin=\dimen170
+\caption@leftmargin=\dimen171
+\caption@rightmargin=\dimen172
+\caption@width=\dimen173
+\caption@indent=\dimen174
+\caption@parindent=\dimen175
+\caption@hangindent=\dimen176
+Package caption Info: Unknown document class (or package),
+(caption)             standard defaults will be used.
+Package caption Info: \@makecaption = \long macro:#1#2->\par \vskip \abovecapti
+onskip \begingroup \small \rmfamily \sbox \@tempboxa {\let \\\heading@cr \@make
+@capt@title {#1}{#2}}\@ifdim {\wd \@tempboxa >\hsize }{\begingroup \samepage \f
+lushing \let \footnote \@footnotemark@gobble \@make@capt@title {#1}{#2}\par \en
+dgroup }{\global \@minipagefalse \hb@xt@ \hsize {\hfil \unhbox \@tempboxa \hfil
+ }}\endgroup \vskip \belowcaptionskip  on input line 1175.
+)
+
+Package caption Warning: Unknown document class (or package),
+(caption)                standard defaults will be used.
+See the caption package documentation for explanation.
+
+\c@caption@flags=\count316
+\c@continuedfloat=\count317
+)
+Package caption Info: New subtype `subfigure' on input line 238.
+\c@subfigure=\count318
+Package caption Info: New subtype `subtable' on input line 238.
+\c@subtable=\count319
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/tool
+s\dcolumn.sty
+Package: dcolumn 2025/10/21 v1.06 decimal alignment package (DPC)
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/tool
+s\array.sty
+Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
+\col@sep=\dimen177
+\ar@mcellbox=\box70
+\extrarowheight=\dimen178
+\NC@list=\toks35
+\extratabsurround=\skip57
+\backup@length=\skip58
+\ar@cellbox=\box71
+))
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/mult
+irow\multirow.sty
+Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
+\multirow@colwidth=\skip59
+\multirow@cntb=\count320
+\multirow@dima=\skip60
+\bigstrutjot=\dimen179
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/enum
+item\enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\labelindent=\skip61
+\enit@outerparindent=\dimen180
+\enit@toks=\toks36
+\enit@inbox=\box72
+\enit@count@id=\count321
+\enitdp@description=\count322
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/tool
+s\bm.sty
+Package: bm 2025/10/21 v1.2g Bold Symbol Support (DPC/FMi)
+\symboldoperators=\mathgroup6
+\symboldletters=\mathgroup7
+\symboldsymbols=\mathgroup8
+Package bm Info: No bold for \OMX/cmex/m/n, using \pmb.
+Package bm Info: No bold for \U/msa/m/n, using \pmb.
+Package bm Info: No bold for \U/msb/m/n, using \pmb.
+LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 149.
+LaTeX Info: Redefining \bm on input line 219.
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/math
+tools\mathtools.sty
+Package: mathtools 2024/10/04 v1.31 mathematical typesetting tools
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/tool
+s\calc.sty
+Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
+\calc@Acount=\count323
+\calc@Bcount=\count324
+\calc@Adimen=\dimen181
+\calc@Bdimen=\dimen182
+\calc@Askip=\skip62
+\calc@Bskip=\skip63
+LaTeX Info: Redefining \setlength on input line 86.
+LaTeX Info: Redefining \addtolength on input line 87.
+\calc@Ccount=\count325
+\calc@Cskip=\skip64
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/math
+tools\mhsetup.sty
+Package: mhsetup 2021/03/18 v1.4 programming setup (MH)
+)
+\g_MT_multlinerow_int=\count326
+\l_MT_multwidth_dim=\dimen183
+\origjot=\skip65
+\l_MT_shortvdotswithinadjustabove_dim=\dimen184
+\l_MT_shortvdotswithinadjustbelow_dim=\dimen185
+\l_MT_above_intertext_sep=\dimen186
+\l_MT_below_intertext_sep=\dimen187
+\l_MT_above_shortintertext_sep=\dimen188
+\l_MT_below_shortintertext_sep=\dimen189
+\xmathstrut@box=\box73
+\xmathstrut@dim=\dimen190
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/brak
+et\braket.sty)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/doub
+lestroke\dsfont.sty
+Package: dsfont 1995/08/01 v0.1 Double stroke roman fonts
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/line
+no\lineno.sty
+Package: lineno 2025/05/13 line numbers on paragraphs v5.5
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/kvop
+tions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/generic/lt
+xcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/kvse
+tkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+))
+\linenopenalty=\count327
+\output=\toks37
+\linenoprevgraf=\count328
+\linenumbersep=\dimen191
+\linenumberwidth=\dimen192
+\c@linenumber=\count329
+\c@pagewiselinenumber=\count330
+\c@LN@truepage=\count331
+\c@internallinenumber=\count332
+\c@internallinenumbers=\count333
+\quotelinenumbersep=\dimen193
+\bframerule=\dimen194
+\bframesep=\dimen195
+\bframebox=\box74
+\@LN@amsmath@ams@eqpen=\count334
+
+
+LaTeX Warning: Command \@parboxrestore  has changed.
+               Check if current package is valid.
+
+)
+Class revtex4-2 Info: Unrecognized array package. Please update this document c
+lass! (Proceeding with fingers crossed.) on input line 72.
+Class revtex4-2 Info: cite was not loaded (OK!) on input line 72.
+Class revtex4-2 Info: mcite was not loaded (OK!) on input line 72.
+Class revtex4-2 Info: multicol was not loaded (OK!) on input line 72.
+Package csquotes Info: Checking for multilingual support...
+Package csquotes Info: ... found 'babel' package.
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/l3ba
+ckend\l3backend-pdftex.def
+File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count335
+) (modulatorFree.aux
+
+LaTeX Warning: Label `fig:third' multiply defined.
+
+
+LaTeX Warning: Label `sub@fig:third' multiply defined.
+
+)
+\openout1 = `modulatorFree.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for T2A/cmr/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Info: Redefining \th on input line 72.
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/context/ba
+se/mkii\supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count336
+\scratchdimen=\dimen196
+\scratchbox=\box75
+\nofMPsegments=\count337
+\nofMParguments=\count338
+\everyMPshowfont=\toks38
+\MPscratchCnt=\count339
+\MPscratchDim=\dimen197
+\MPnumerator=\count340
+\makeMPintoPDFobject=\count341
+\everyMPtoPDFconversion=\toks39
+)
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/epst
+opdf-pkg\epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/00mi
+ktex\epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: End \AtBeginDocument code.
+Class revtex4-2 Info: Overriding lineo.sty, restoring output routine, on input 
+line 72.
+Class revtex4-2 Info: Line numbering not turned on yet on input line 72.
+\openout3 = `modulatorFreeNotes.bib'.
+
+Class revtex4-2 Info: Overriding \@LN@LLerror on input line 72.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 102
+.
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/amsf
+onts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 102
+.
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/amsf
+onts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+) [1{C:/Users/Пользователь/AppData/Local/MiKTeX/fonts/map/pdftex/pd
+ftex.map}]
+
+pdfTeX warning: miktex-pdftex.exe (file ./figures/generalScheme_en.pdf): PDF in
+clusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/generalScheme_en.pdf, id=15, 540.82048pt x 330.15346pt>
+File: figures/generalScheme_en.pdf Graphic file (type pdf)
+<use figures/generalScheme_en.pdf>
+Package pdftex.def Info: figures/generalScheme_en.pdf  used on input line 133.
+(pdftex.def)             Requested size: 203.99689pt x 124.53267pt.
+<figures/Driving_signals_2laser.pdf, id=16, 194.7275pt x 70.2625pt>
+File: figures/Driving_signals_2laser.pdf Graphic file (type pdf)
+<use figures/Driving_signals_2laser.pdf>
+Package pdftex.def Info: figures/Driving_signals_2laser.pdf  used on input line
+ 139.
+(pdftex.def)             Requested size: 203.99689pt x 73.60945pt.
+
+
+pdfTeX warning: miktex-pdftex.exe (file ./figures/3laser_no_pulses.pdf): PDF in
+clusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/3laser_no_pulses.pdf, id=17, 594.7821pt x 310.15875pt>
+File: figures/3laser_no_pulses.pdf Graphic file (type pdf)
+<use figures/3laser_no_pulses.pdf>
+Package pdftex.def Info: figures/3laser_no_pulses.pdf  used on input line 145.
+(pdftex.def)             Requested size: 203.99689pt x 106.37544pt.
+<figures/Driving_signals_3laser.pdf, id=18, 194.7275pt x 98.3675pt>
+File: figures/Driving_signals_3laser.pdf Graphic file (type pdf)
+<use figures/Driving_signals_3laser.pdf>
+Package pdftex.def Info: figures/Driving_signals_3laser.pdf  used on input line
+ 151.
+(pdftex.def)             Requested size: 203.99689pt x 103.05324pt.
+
+LaTeX Warning: Reference `fig:three_laser_pattern' on page 2 undefined on input
+ line 175.
+
+[2]
+Underfull \hbox (badness 2828) in paragraph at lines 221--224
+\T2A/cmr/m/n/10 first per-formed nu-mer-i-cal sim-u-la-tion of the ^^P   mas-
+ []
+
+[3 <./figures/generalScheme_en.pdf> <./figures/Driving_signals_2laser.pdf
+
+pdfTeX warning: miktex-pdftex.exe (file ./figures/Driving_signals_2laser.pdf): 
+PDF inclusion: multiple pdfs with page group included in a single page
+> <./figures/3laser_no_pulses.pdf
+
+pdfTeX warning: miktex-pdftex.exe (file ./figures/3laser_no_pulses.pdf): PDF in
+clusion: multiple pdfs with page group included in a single page
+> <./figures/Driving_signals_3laser.pdf
+
+pdfTeX warning: miktex-pdftex.exe (file ./figures/Driving_signals_3laser.pdf): 
+PDF inclusion: multiple pdfs with page group included in a single page
+>]
+Underfull \hbox (badness 1769) in paragraph at lines 243--244
+[][]\T2A/cmr/m/n/10 Since tem-per-a-ture vari-a-tions can shift the emis-
+ []
+
+
+
+pdfTeX warning: miktex-pdftex.exe (file ./figures/simulationResults_en.pdf): PD
+F inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/simulationResults_en.pdf, id=154, 796.77673pt x 540.70004pt>
+File: figures/simulationResults_en.pdf Graphic file (type pdf)
+<use figures/simulationResults_en.pdf>
+Package pdftex.def Info: figures/simulationResults_en.pdf  used on input line 2
+62.
+(pdftex.def)             Requested size: 246.0pt x 166.93874pt.
+[4]
+
+LaTeX Warning: A float is stuck (cannot be placed); try class option [floatfix]
+ on input line 270.
+
+
+
+pdfTeX warning: miktex-pdftex.exe (file ./figures/Experimental_setup_2plus3.pdf
+): PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/Experimental_setup_2plus3.pdf, id=161, 819.42134pt x 364.2408pt>
+File: figures/Experimental_setup_2plus3.pdf Graphic file (type pdf)
+<use figures/Experimental_setup_2plus3.pdf>
+Package pdftex.def Info: figures/Experimental_setup_2plus3.pdf  used on input l
+ine 272.
+(pdftex.def)             Requested size: 246.0pt x 109.35089pt.
+
+
+pdfTeX warning: miktex-pdftex.exe (file ./figures/spectraAndPulses_en.pdf): PDF
+ inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/spectraAndPulses_en.pdf, id=162, 842.18637pt x 583.33932pt>
+File: figures/spectraAndPulses_en.pdf Graphic file (type pdf)
+<use figures/spectraAndPulses_en.pdf>
+Package pdftex.def Info: figures/spectraAndPulses_en.pdf  used on input line 28
+1.
+(pdftex.def)             Requested size: 246.0pt x 170.39241pt.
+[5 <./figures/simulationResults_en.pdf> <./figures/Experimental_setup_2plus3.pd
+f
+
+pdfTeX warning: miktex-pdftex.exe (file ./figures/Experimental_setup_2plus3.pdf
+): PDF inclusion: multiple pdfs with page group included in a single page
+> <./figures/spectraAndPulses_en.pdf
+
+pdfTeX warning: miktex-pdftex.exe (file ./figures/spectraAndPulses_en.pdf): PDF
+ inclusion: multiple pdfs with page group included in a single page
+>]
+
+pdfTeX warning: miktex-pdftex.exe (file ./figures/experimentalResults_en.pdf): 
+PDF inclusion: found PDF version <1.7>, but at most version <1.5> allowed
+<figures/experimentalResults_en.pdf, id=316, 785.33403pt x 551.90193pt>
+File: figures/experimentalResults_en.pdf Graphic file (type pdf)
+<use figures/experimentalResults_en.pdf>
+Package pdftex.def Info: figures/experimentalResults_en.pdf  used on input line
+ 292.
+(pdftex.def)             Requested size: 246.0pt x 172.87315pt.
+<figures/Temperature_effect.jpg, id=317, 963.6pt x 222.8325pt>
+File: figures/Temperature_effect.jpg Graphic file (type jpg)
+<use figures/Temperature_effect.jpg>
+Package pdftex.def Info: figures/Temperature_effect.jpg  used on input line 303
+.
+(pdftex.def)             Requested size: 246.0pt x 56.88443pt.
+[6 <./figures/experimentalResults_en.pdf> <./figures/Temperature_effect.jpg>]
+<figures/QKD_exp_setup.jpg, id=344, 642.4pt x 210.7875pt>
+File: figures/QKD_exp_setup.jpg Graphic file (type jpg)
+<use figures/QKD_exp_setup.jpg>
+Package pdftex.def Info: figures/QKD_exp_setup.jpg  used on input line 323.
+(pdftex.def)             Requested size: 246.0pt x 80.71762pt.
+
+[7 <./figures/QKD_exp_setup.jpg>]
+Underfull \hbox (badness 10000) in paragraph at lines 364--365
+
+ []
+
+LaTeX Font Info:    Trying to load font information for U+euf on input line 366
+.
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/amsf
+onts\ueuf.fd
+File: ueuf.fd 2013/01/14 v3.01 Euler Fraktur
+)
+Underfull \hbox (badness 10000) in paragraph at lines 385--386
+
+ []
+
+[8]
+Underfull \hbox (badness 2818) in paragraph at lines 447--448
+[]\T2A/cmr/m/n/10 Let $\OMS/cmsy/m/n/10 S []$ \T2A/cmr/m/n/10 be a space of all
+ den-sity op-er-a-tors
+ []
+
+
+Underfull \hbox (badness 3471) in paragraph at lines 447--448
+\T2A/cmr/m/n/10 over $\OMS/cmsy/m/n/10 H$\T2A/cmr/m/n/10 . Con-sider some pro-j
+ec-tive mea-sure-ment
+ []
+
+LaTeX Font Info:    Trying to load font information for U+dsrom on input line 4
+49.
+
+(C:\Users\Пользователь\AppData\Local\Programs\MiKTeX\tex/latex/doub
+lestroke\udsrom.fd
+File: Udsrom.fd 1995/08/01 v0.1 Double stroke roman font definitions
+) [9] [10]
+Overfull \vbox (3.25316pt too high) has occurred while \output is active []
+
+
+Overfull \vbox (8.25316pt too high) has occurred while \output is active []
+
+
+[11]
+<figures/KeyRates_en.pdf, id=368, 433.62pt x 271.0125pt>
+File: figures/KeyRates_en.pdf Graphic file (type pdf)
+<use figures/KeyRates_en.pdf>
+Package pdftex.def Info: figures/KeyRates_en.pdf  used on input line 623.
+(pdftex.def)             Requested size: 246.0pt x 153.7509pt.
+ (modulatorFree.bbl [12 <./figures/KeyRates_en.pdf>]
+Underfull \hbox (badness 10000) in paragraph at lines 107--114
+ []\T2A/cmr/m/n/9 National Se-cu-rity Agency (NSA), Quan-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 107--114
+ \T2A/cmr/m/n/9 tum key dis-tri-bu-tion (QKD) and quan-tum
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 107--114
+ \T2A/cmr/m/n/9 cryp-tog-ra-phy (QC), Of-fi-cial NSA web-site:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 107--114
+ \T2A/cmr/m/n/9 https://www.nsa.gov/Cybersecurity/Quantum-Key-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 107--114
+ \T2A/cmr/m/n/9 Distribution-QKD-and-Quantum-Cryptography-QC/
+ []
+
+
+Underfull \hbox (badness 7540) in paragraph at lines 117--124
+ []\T2A/cmr/m/n/9 National Cy-ber Se-cu-rity Cen-ter (NCSC), Quan-
+ []
+
+
+Underfull \hbox (badness 4205) in paragraph at lines 117--124
+ \T2A/cmr/m/n/9 tum se-cu-rity tech-nolo-gies, Of-fi-cial NCSC web-site:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 117--124
+ \T2A/cmr/m/n/9 https://www.ncsc.gov.uk/whitepaper/quantum-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 127--134
+ []\T2A/cmr/m/n/9 Agence na-tionale de la s^^Aecurit^^Ae des
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 127--134
+ \T2A/cmr/m/n/9 syst^^@emes d'information (ANSSI), Should quan-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 127--134
+ \T2A/cmr/m/n/9 tum key dis-tri-bu-tion be used for se-cure
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 127--134
+ \T2A/cmr/m/n/9 com-mu-ni-ca-tions?, Of-fi-cial ANSSI web-site:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 127--134
+ \T2A/cmr/m/n/9 https://cyber.gouv.fr/en/publications/should-quantum-
+ []
+
+
+Underfull \hbox (badness 1009) in paragraph at lines 154--161
+ []\T2A/cmr/m/n/9 ADVA, BT, ID Quan-tique, KETS, Quan-tum Com-
+ []
+
+
+Underfull \hbox (badness 1910) in paragraph at lines 154--161
+ \T2A/cmr/m/n/9 and Toshiba Eu-rope Lim-ited, Com-mu-nity re-sponse
+ []
+
+
+Underfull \hbox (badness 8094) in paragraph at lines 154--161
+ \T2A/cmr/m/n/9 to the NCSC 2020 quan-tum se-cu-rity tech-nolo-
+ []
+
+
+Underfull \hbox (badness 3029) in paragraph at lines 154--161
+ \T2A/cmr/m/n/9 gies white pa-per, Quan-tum Com-mu-ni-ca-tions Hub:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 154--161
+ \T2A/cmr/m/n/9 https://www.quantumcommshub.net/news/community-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 154--161
+ \T2A/cmr/m/n/9 response-to-the-ncsc-2020-quantum-security-
+ []
+
+
+Underfull \hbox (badness 1248) in paragraph at lines 317--326
+ \T2A/cmr/m/n/9 M. San-zaro, Z. L. Yuan, and A. J. Shields, Sim-
+ []
+
+
+Underfull \hbox (badness 2229) in paragraph at lines 387--393
+ []\T2A/cmr/m/n/9 K. Pe-ter-mann, \T2A/cmr/m/it/9 Laser Diode Mod-u-la-tion and
+ Noise
+ []
+
+) [13] (modulatorFree.aux)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+ ***********
+
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: There were multiply-defined labels.
+
+ ) 
+Here is how much of TeX's memory you used:
+ 11806 strings out of 467870
+ 196248 string characters out of 5409159
+ 655014 words of memory out of 5000000
+ 40481 multiletter control sequences out of 15000+600000
+ 651387 words of font info for 107 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 71i,19n,79p,1750b,562s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\Пользователь\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/l
+h-t2a/dpi600\lati1000.pk> <C:\Users\Пользователь\AppData\Local\MiKT
+eX\fonts/pk/ljfour/lh/lh-t2a/dpi600\labx1000.pk> <C:\Users\Пользовате
+ль\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\larm0800.pk> <C:\Use
+rs\Пользователь\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi6
+00\labx0900.pk> <C:\Users\Пользователь\AppData\Local\MiKTeX\fonts/p
+k/ljfour/lh/lh-t2a/dpi600\larm0900.pk> <C:\Users\Пользователь\AppDa
+ta\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\lati0900.pk> <C:\Users\Пол�
+�зователь\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\larm060
+0.pk> <C:\Users\Пользователь\AppData\Local\MiKTeX\fonts/pk/ljfour/l
+h/lh-t2a/dpi600\larm0700.pk> <C:\Users\Пользователь\AppData\Local\M
+iKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\larm1000.pk> <C:\Users\Пользова�
+�ель\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi600\labx1200.pk><C:/U
+sers/Пользователь/AppData/Local/Programs/MiKTeX/fonts/type1/public/
+amsfonts/cm/cmex10.pfb><C:/Users/Пользователь/AppData/Local/Program
+s/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/Пользоват
+ель/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb>
+<C:/Users/Пользователь/AppData/Local/Programs/MiKTeX/fonts/type1/pu
+blic/amsfonts/cm/cmmi5.pfb><C:/Users/Пользователь/AppData/Local/Pro
+grams/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/Пользов�
+�тель/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pf
+b><C:/Users/Пользователь/AppData/Local/Programs/MiKTeX/fonts/type1/
+public/amsfonts/cm/cmmi9.pfb><C:/Users/Пользователь/AppData/Local/P
+rograms/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Пользо�
+�атель/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.
+pfb><C:/Users/Пользователь/AppData/Local/Programs/MiKTeX/fonts/type
+1/public/amsfonts/cm/cmr5.pfb><C:/Users/Пользователь/AppData/Local/
+Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/Пользо�
+�атель/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.p
+fb><C:/Users/Пользователь/AppData/Local/Programs/MiKTeX/fonts/type1
+/public/amsfonts/cm/cmr9.pfb><C:/Users/Пользователь/AppData/Local/P
+rograms/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/Пользо
+ватель/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy5
+.pfb><C:/Users/Пользователь/AppData/Local/Programs/MiKTeX/fonts/typ
+e1/public/amsfonts/cm/cmsy6.pfb><C:/Users/Пользователь/AppData/Loca
+l/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/Польз
+ователь/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cms
+y9.pfb><C:/Users/Пользователь/AppData/Local/Programs/MiKTeX/fonts/t
+ype1/public/doublestroke/dsrom10.pfb><C:/Users/Пользователь/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/euler/eufm10.pfb><C:/Users/�
+�ользователь/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfon
+ts/euler/eufm7.pfb><C:/Users/Пользователь/AppData/Local/Programs/Mi
+KTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on modulatorFree.pdf (13 pages, 1389971 bytes).
+PDF statistics:
+ 888 PDF objects out of 1000 (max. 8388607)
+ 0 named destinations out of 1000 (max. 500000)
+ 56 words of extra memory for PDF output out of 10000 (max. 10000000)
+
